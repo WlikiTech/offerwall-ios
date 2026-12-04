@@ -5,8 +5,8 @@ Opens the Rewardrail offerwall in your app. iOS 14 or later, Swift Package Manag
 
 ## 1. Add it
 
-**Swift Package Manager:** Xcode › File › Add Package Dependencies… › the Rewardrail SDK repository URL › add
-**RewardrailOfferwall** to your app target.
+**Swift Package Manager:** Xcode › File › Add Package Dependencies… › `https://github.com/WlikiTech/offerwall-ios`,
+version 0.1.0 › add **RewardrailOfferwall** to your app target.
 
 **CocoaPods:** the pod is not on the CocoaPods trunk (it takes no new pods), so name its repository in your `Podfile`:
 
